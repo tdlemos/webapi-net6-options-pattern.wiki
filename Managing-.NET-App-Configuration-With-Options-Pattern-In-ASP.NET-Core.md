@@ -2,9 +2,9 @@ This is how I manage application settings (appsettings.json) with Options Patter
 
 First, we must create the variables in appsettings.json we want to use in the application. In my case I created **MySettings** variables.
 
+**[appsettings.json]**
 ```json
 {
-  ...,
   "MySettings": {
     "Name": "John",
     "LastName": "Lenon",
@@ -17,6 +17,7 @@ First, we must create the variables in appsettings.json we want to use in the ap
 ```
 Then we create a class that matches exactly the variables in appsettings.json.
 
+**[MySettings.cs]**
 ```C#
 namespace webapi_net6_options_pattern;
 
@@ -33,6 +34,8 @@ public class Action {
 }
 ```
 To handle this configuration we have to create a setup class using IConfigureOptions interface necessary for the implementation.
+
+**[ApplicationOptionsSetup.cs]**
 ```C#
 using Microsoft.Extensions.Options;
 
@@ -59,6 +62,8 @@ Then we have to configure the implementation to read and make options available 
 builder.Services.ConfigureOptions<ApplicationOptionsSetup>();
 ```
 The file Program.cs file looks like this:
+
+**[Program.cs]**
 ```C#
 using Microsoft.Extensions.Options;
 using webapi_net6_options_pattern;
