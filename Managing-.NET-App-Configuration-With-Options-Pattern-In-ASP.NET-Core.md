@@ -4,13 +4,7 @@ First, we must create the variables in appsettings.json we want to use in the ap
 
 ```json
 {
-  "Logging": {
-    "LogLevel": {
-      "Default": "Information",
-      "Microsoft.AspNetCore": "Warning"
-    }
-  },
-  "AllowedHosts": "*",
+  ...,
   "MySettings": {
     "Name": "John",
     "LastName": "Lenon",
