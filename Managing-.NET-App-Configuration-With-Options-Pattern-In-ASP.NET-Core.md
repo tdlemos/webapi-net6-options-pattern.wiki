@@ -57,10 +57,11 @@ public class ApplicationOptionsSetup : IConfigureOptions<MySettings>
     }
 }
 ```
-Then we have to configure the implementation to read and make options available to the App. To do that, we have to add the configuration line in **Program.cs** file.
+Then we have to configure ApplicationOptionsSetup class into configuration operions in **Program.cs** file.
 ```C#
 builder.Services.ConfigureOptions<ApplicationOptionsSetup>();
 ```
+
 The file Program.cs file looks like this:
 
 **[Program.cs]**
