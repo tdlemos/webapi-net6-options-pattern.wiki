@@ -89,8 +89,9 @@ app.MapGet("/mysettings", (IOptions<MySettings> options) =>
 
 app.Run();
 ```
-Since I'm using minimal API, the controller is configured inside the Program.cs.
-Notice I have created mysettings route with Get Http method. In this method I'm return the entire value of my settings.
+In this case I'm using minimal API and the controller is configured inside the Program.cs too. The method I created is Get method named _mysettings_.
+To use the configuration options in the app we have to add IOptions<MySettings> in the constructor so it can passed by dependency injection.
+
 Here is the result of our application:
 
 ![image](https://user-images.githubusercontent.com/63570884/210187854-dd3dbef6-f48d-4173-85af-9245d14da933.png)
