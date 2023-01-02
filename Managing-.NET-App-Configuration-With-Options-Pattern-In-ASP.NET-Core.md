@@ -90,9 +90,9 @@ app.MapGet("/mysettings", (IOptions<MySettings> options) =>
 app.Run();
 ```
 
-To use the configuration options in the app we have to add ```IOptions<MySettings>``` in the constructor so it passes the class and the values by dependency injection.
+To use the configuration settings in the app we have to add ```IOptions<MySettings>``` in the constructor class we want to use it. 
 
-In this case I'm using minimal API and the controller is configured inside the **Program.cs** too. The route created in the app is a get method named **_mysettings_**.
+In this case I'm using minimal API and the controller is configured inside the **Program.cs**. The route created in the app is a get method named **_mysettings_**.
 
 
 Here is the result of our application:
