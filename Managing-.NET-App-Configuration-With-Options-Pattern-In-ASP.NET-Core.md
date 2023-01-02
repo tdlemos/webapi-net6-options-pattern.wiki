@@ -33,7 +33,7 @@ public class Action {
   public string Value { get; set; }
 }
 ```
-To handle this configuration we have to create a setup class using IConfigureOptions interface necessary for the implementation.
+To handle this configuration we have to create a setup class using _**IConfigureOptions**_ interface necessary for the implementation.
 
 **[ApplicationOptionsSetup.cs]**
 ```C#
@@ -57,7 +57,7 @@ public class ApplicationOptionsSetup : IConfigureOptions<MySettings>
     }
 }
 ```
-Then we have to configure ApplicationOptionsSetup class into configuration operions in **Program.cs** file.
+Then we have to configure _**ApplicationOptionsSetup**_ class into configuration operions in **Program.cs** file.
 ```C#
 builder.Services.ConfigureOptions<ApplicationOptionsSetup>();
 ```
