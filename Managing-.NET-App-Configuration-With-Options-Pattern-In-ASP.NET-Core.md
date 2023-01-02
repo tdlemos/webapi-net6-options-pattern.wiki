@@ -1,6 +1,6 @@
 This is how I manage application settings (appsettings.json) with Options Pattern in ASP.NET Core .NET6.
 
-First, we must create the variables in appsettings.json we want to use in the application. In my case I created **MySettings** variables.
+First, we must create the variables inside appsettings.json file we want to use in the application. In my case I created **MySettings** variables.
 
 **[appsettings.json]**
 ```json
@@ -15,7 +15,7 @@ First, we must create the variables in appsettings.json we want to use in the ap
   }
 }
 ```
-Then we create a class that matches exactly the variables in appsettings.json.
+Then we have to create a class that matches exactly the same properties name and types as the variables in **appsettings.json**.
 
 **[MySettings.cs]**
 ```C#
